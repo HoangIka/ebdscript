@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.20)
+project(ebdscript LANGUAGES C CXX)
+
+# Force use of MinGW-w64 compiler from MSYS2
+set(CMAKE_C_COMPILER "C:/msys64/mingw64/bin/gcc.exe" CACHE FILEPATH "C compiler" FORCE)
+set(CMAKE_CXX_COMPILER "C:/msys64/mingw64/bin/g++.exe" CACHE FILEPATH "C++ compiler" FORCE)
+# Compiler setup
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_BUILD_TYPE Release)
+
+set(BUILD_SHARED_LIBS OFF)
+
+
+add_executable(ebds src/main.cpp)
+add_executable(ebds_vm src/intepret.cpp)

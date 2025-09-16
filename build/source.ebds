@@ -1,0 +1,9 @@
+imp math
+a = 14214124
+b = a+221312312
+text : string = "dsaodjasdnonsa lsadkl xclkvlm fa\" \\\nasjdisadosabib asodn oia"
+result = math.add(a, b)
+
+func minus(a : int,b : int = 10)
+    ret a - b
+end
